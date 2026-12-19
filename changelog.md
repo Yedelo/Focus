@@ -1,3 +1,3 @@
-# 1.0.0
+# 1.1.2
 
-Initial release
+- Updated to Geode v6
